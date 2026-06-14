@@ -10,6 +10,7 @@ from sklearn.compose import make_column_transformer
 from sklearn.pipeline import make_pipeline
 from sklearn.pipeline import Pipeline
 from sklearn.impute import SimpleImputer
+from sklearn.metrics import mean_squared_error, r2_score
 
 # for model training, tuning, and evaluation
 import xgboost as xgb
